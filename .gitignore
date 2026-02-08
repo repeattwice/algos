@@ -1,0 +1,31 @@
+# Файлы Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Папки бинарников
+bin/
+
+# Тестовые выходные файлы
+*.test
+*.out
+
+# Go workspace файлы
+go.work
+go.work.sum
+
+# Папка зависимостей
+vendor/
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+EOF
